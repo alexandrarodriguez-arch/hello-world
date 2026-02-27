@@ -1,3 +1,2 @@
 # hello-world
-Este repositorio es para practicar el flujo de GitHub
-Alexandra Rodriguez
+Aqui guardaremos las configuraciones que se realizaran en Asterisk para mantener un control de cambios
